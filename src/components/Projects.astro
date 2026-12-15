@@ -76,10 +76,13 @@ const error = projectsError || relationError || toolsError;
         return (
           <article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0">
             <div class="w-full md:w-1/2">
-              <div class="relative flex flex-col items-center col-span-6 row-span-5 gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl sm:rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
+              <div class="relative transition duration-500 ease-in-out transform shadow-xl overflow-hidden rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
                 <img 
                   alt={project.title} 
-                  class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105" 
+                  width="800"
+                  height="450"
+                  decoding="async"
+                  class="block object-cover object-top w-full h-56 sm:h-auto transition duration-500 md:scale-110 md:group-hover:scale-105" 
                   loading="lazy" 
                   src={project.image || "/placeholder-project.webp"} 
                 />
