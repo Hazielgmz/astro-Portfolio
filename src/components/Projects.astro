@@ -67,7 +67,7 @@ const error = projectsError || relationError || toolsError;
 ---
 
 {error ? (
-  <p class="text-center text-red-500 dark:text-red-400 mt-8">Error al cargar proyectos: {error.message}</p>
+  <p class="text-center text-red-500 dark:text-red-400 mt-8">Error loading projects: {error.message}</p>
 ) : (
   <div class="flex flex-col gap-y-16 mt-16">
     {projects && projects.length > 0 ? (
@@ -132,7 +132,7 @@ const error = projectsError || relationError || toolsError;
         );
       })
     ) : (
-      <p class="text-center text-gray-600 dark:text-gray-400">No hay proyectos disponibles.</p>
+      <p class="text-center text-gray-600 dark:text-gray-400">No projects available.</p>
     )}
   </div>
 )}

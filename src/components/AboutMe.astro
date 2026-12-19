@@ -11,7 +11,7 @@ const { data: aboutMe, error } = await supabase
 
 {error ? (
   <p class="text-center text-red-500 dark:text-red-400 mt-24 pt-6">
-    Error al cargar: {error.message}
+    Error loading profile: {error.message}
   </p>
 ) : (
   <article class="flex flex-col items-center justify-center gap-8 text-gray-700 dark:text-gray-300 md:flex-row mt-24 pt-6">
@@ -37,7 +37,7 @@ const { data: aboutMe, error } = await supabase
       width="200"
       height="200"
       src={aboutMe.profile_image}
-      alt="Foto de perfil"
+      alt="Profile picture"
       class="order-1 object-cover w-64 h-full p-1 md:order-2 rotate-3 lg:p-2 lg:w-64 aspect-square rounded-2xl bg-black/20 dark:bg-yellow-500/5 ring-1 ring-black/70 dark:ring-white/20"
       style="object-position: 50% 50%"
     />
